@@ -12,4 +12,6 @@ curl -fsSL https://raw.githubusercontent.com/FastFix-SF/blindless-vision/main/in
 
 Or download [VISION.dmg](https://github.com/FastFix-SF/blindless-vision/releases/latest/download/VISION.dmg), drag VISION to Applications and open it. The first time, macOS asks you to allow it: System Settings › Privacy & Security › Open Anyway.
 
-VISION then guides you through the rest.
+VISION then guides you through the rest, one click per step.
+
+Its brain is Claude: you need a Claude plan (Pro or higher), and the guide signs you in from your browser. Once installed, VISION keeps itself up to date.
