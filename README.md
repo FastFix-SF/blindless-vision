@@ -14,4 +14,4 @@ Or download [VISION.dmg](https://github.com/FastFix-SF/blindless-vision/releases
 
 VISION then guides you through the rest, one click per step.
 
-Its brain is Claude: you need a Claude plan (Pro or higher), and the guide signs you in from your browser. Once installed, VISION keeps itself up to date.
+You pick its brain: a free AI service (OpenRouter, Google Gemini, APInex or any other) or your Claude plan. Once installed, VISION keeps itself up to date.
